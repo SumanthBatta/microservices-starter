@@ -18,7 +18,8 @@
 [INFO] skip non existing resourceDirectory /Users/batta.sumanth/projects/microservices-new/product-service/src/test/resources
 [INFO] 
 [INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ product-service ---
-[INFO] Nothing to compile - all classes are up to date.
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
 [INFO] 
 [INFO] <<< spring-boot:3.4.4:run (default-cli) < test-compile @ product-service <<<
 [INFO] 
@@ -35,249 +36,50 @@
 
  :: Spring Boot ::                (v3.4.4)
 
-2025-11-08T21:01:12.034+05:30  INFO 18272 --- [product-service] [           main] c.s.p.service.ProductServiceApplication  : Starting ProductServiceApplication using Java 17.0.16 with PID 18272 (/Users/batta.sumanth/projects/microservices-new/product-service/target/classes started by batta.sumanth in /Users/batta.sumanth/projects/microservices-new/product-service)
-2025-11-08T21:01:12.036+05:30  INFO 18272 --- [product-service] [           main] c.s.p.service.ProductServiceApplication  : No active profile set, falling back to 1 default profile: "default"
-2025-11-08T21:01:12.312+05:30  INFO 18272 --- [product-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
-2025-11-08T21:01:12.392+05:30  INFO 18272 --- [product-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 77 ms. Found 1 MongoDB repository interface.
-2025-11-08T21:01:12.456+05:30  INFO 18272 --- [product-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=150bcc40-c0d2-34fe-b7eb-1db7c1b806c9
-2025-11-08T21:01:12.587+05:30  INFO 18272 --- [product-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
-2025-11-08T21:01:12.592+05:30  INFO 18272 --- [product-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-11-08T21:01:12.592+05:30  INFO 18272 --- [product-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
-2025-11-08T21:01:12.623+05:30  INFO 18272 --- [product-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-11-08T21:01:12.623+05:30  INFO 18272 --- [product-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 569 ms
-2025-11-08T21:01:12.721+05:30  INFO 18272 --- [product-service] [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "5.2.1"}, "os": {"type": "Darwin", "name": "Mac OS X", "architecture": "aarch64", "version": "26.0.1"}, "platform": "Java/Homebrew/17.0.16+0"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@59a2388e, com.mongodb.Jep395RecordCodecProvider@186d8a71, com.mongodb.KotlinCodecProvider@3dc40ab9]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}
-2025-11-08T21:01:12.756+05:30  INFO 18272 --- [product-service] [localhost:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=localhost:27017, type=STANDALONE, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=13, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=26519167, minRoundTripTimeNanos=0}
-2025-11-08T21:01:12.974+05:30 DEBUG 18272 --- [product-service] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
-2025-11-08T21:01:13.006+05:30 DEBUG 18272 --- [product-service] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
-2025-11-08T21:01:13.016+05:30 DEBUG 18272 --- [product-service] [           main] s.w.s.m.m.a.RequestMappingHandlerAdapter : ControllerAdvice beans: 0 @ModelAttribute, 0 @InitBinder, 1 RequestBodyAdvice, 1 ResponseBodyAdvice
-2025-11-08T21:01:13.033+05:30 DEBUG 18272 --- [product-service] [           main] .m.m.a.ExceptionHandlerExceptionResolver : ControllerAdvice beans: 0 @ExceptionHandler, 1 ResponseBodyAdvice
-2025-11-08T21:01:13.090+05:30  INFO 18272 --- [product-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
-2025-11-08T21:01:13.107+05:30  WARN 18272 --- [product-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2025-11-08T21:01:13.122+05:30  INFO 18272 --- [product-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 52380 (http) with context path '/'
-2025-11-08T21:01:13.123+05:30  INFO 18272 --- [product-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 52380
-2025-11-08T21:01:13.125+05:30  INFO 18272 --- [product-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2025-11-08T21:01:13.137+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2025-11-08T21:01:13.139+05:30  INFO 18272 --- [product-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
-2025-11-08T21:01:13.144+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2025-11-08T21:01:13.222+05:30 DEBUG 18272 --- [product-service] [           main] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/
-2025-11-08T21:01:13.276+05:30 DEBUG 18272 --- [product-service] [           main] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:01:13.381+05:30 DEBUG 18272 --- [product-service] [           main] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:01:13.382+05:30 DEBUG 18272 --- [product-service] [           main] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:01:13.392+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2025-11-08T21:01:13.393+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
-2025-11-08T21:01:13.394+05:30  INFO 18272 --- [product-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
-2025-11-08T21:01:13.395+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1762615873394 with initial instances count: 0
-2025-11-08T21:01:13.396+05:30  INFO 18272 --- [product-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application PRODUCT-SERVICE with eureka with status UP
-2025-11-08T21:01:13.397+05:30  INFO 18272 --- [product-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1762615873397, current=UP, previous=STARTING]
-2025-11-08T21:01:13.397+05:30  INFO 18272 --- [product-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUCT-SERVICE/macbookpro.lan:product-service:0: registering service...
-2025-11-08T21:01:13.399+05:30 DEBUG 18272 --- [product-service] [foReplicator-%d] o.s.web.client.RestTemplate              : HTTP POST http://localhost:8761/eureka/apps/PRODUCT-SERVICE
-2025-11-08T21:01:13.400+05:30 DEBUG 18272 --- [product-service] [foReplicator-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:01:13.406+05:30 DEBUG 18272 --- [product-service] [foReplicator-%d] o.s.web.client.RestTemplate              : Writing [InstanceInfo [instanceId = macbookpro.lan:product-service:0, appName = PRODUCT-SERVICE, hostName = macbookpro.lan, status = UP, ipAddr = 192.168.31.75, port = 52380, securePort = 443, dataCenterInfo = com.netflix.appinfo.MyDataCenterInfo@1906f937] as "application/json"
-2025-11-08T21:01:13.406+05:30  INFO 18272 --- [product-service] [           main] c.s.p.service.ProductServiceApplication  : Started ProductServiceApplication in 1.573 seconds (process running for 1.804)
-2025-11-08T21:01:13.468+05:30 DEBUG 18272 --- [product-service] [foReplicator-%d] o.s.web.client.RestTemplate              : Response 204 NO_CONTENT
-2025-11-08T21:01:13.468+05:30  INFO 18272 --- [product-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_PRODUCT-SERVICE/macbookpro.lan:product-service:0 - registration status: 204
-2025-11-08T21:01:43.398+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application is null : false
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
-2025-11-08T21:01:43.399+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
-2025-11-08T21:01:43.400+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/
-2025-11-08T21:01:43.400+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:01:43.400+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:01:43.406+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:01:43.411+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:01:43.412+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:01:43.418+05:30  INFO 18272 --- [product-service] [reshExecutor-%d] com.netflix.discovery.DiscoveryClient    : The response status is 200
-2025-11-08T21:01:43.424+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:02:13.426+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:02:13.427+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:02:13.427+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:02:13.427+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:02:13.432+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:02:13.434+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:02:13.434+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:02:43.435+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:02:43.436+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:02:43.438+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:02:43.438+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:02:43.448+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:02:43.448+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:02:43.449+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:03:13.450+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:03:13.451+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:03:13.453+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:03:13.453+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:03:13.459+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:03:13.459+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:03:13.459+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:03:43.528+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:03:43.528+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:03:43.535+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:03:43.535+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:03:43.549+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:03:43.549+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:03:43.550+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:04:13.561+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:04:13.561+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:04:13.564+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:04:13.564+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:04:13.572+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:04:13.572+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:04:13.573+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:04:43.579+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:04:43.579+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:04:43.581+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:04:43.581+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:04:43.588+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:04:43.588+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:04:43.588+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:05:13.599+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:05:13.599+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:05:13.601+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:05:13.601+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:05:13.608+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:05:13.608+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:05:13.609+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:05:43.616+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:05:43.616+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:05:43.620+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:05:43.620+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:05:43.634+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:05:43.634+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:05:43.634+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:06:13.213+05:30  INFO 18272 --- [product-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2025-11-08T21:06:13.640+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:06:13.640+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:06:13.640+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:06:13.641+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:06:13.648+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:06:13.648+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:06:13.648+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:06:43.654+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:06:43.654+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:06:43.657+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:06:43.658+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:06:43.662+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:06:43.662+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:06:43.662+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:07:13.669+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:07:13.669+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:07:13.681+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:07:13.681+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:07:13.702+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:07:13.702+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:07:13.703+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:07:43.709+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:07:43.709+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:07:43.710+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:07:43.710+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:07:43.717+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:07:43.717+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:07:43.718+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:08:13.722+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:08:13.724+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:08:13.723+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:08:13.725+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:08:13.730+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:08:13.730+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:08:13.730+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:08:43.734+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:08:43.734+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:08:43.734+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:08:43.734+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:08:43.737+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:08:43.738+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:08:43.738+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:09:13.746+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:09:13.746+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:09:13.748+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:09:13.748+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:09:13.753+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:09:13.753+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:09:13.754+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:09:43.759+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:09:43.761+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:09:43.762+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:09:43.762+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:09:43.766+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:09:43.766+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:09:43.766+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:10:13.776+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:10:13.776+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:10:13.778+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:10:13.778+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:10:13.782+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:10:13.782+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:10:13.782+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:10:43.795+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:10:43.795+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:10:43.799+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:10:43.799+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:10:43.810+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:10:43.810+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:10:43.811+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:11:13.223+05:30  INFO 18272 --- [product-service] [rap-executor-%d] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
-2025-11-08T21:11:13.817+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:11:13.819+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:11:13.817+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:11:13.820+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:11:13.830+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:11:13.830+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:11:13.831+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:11:43.844+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:11:43.845+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:11:43.845+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:11:43.845+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:11:43.850+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:11:43.850+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:11:43.852+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:12:13.862+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:12:13.862+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:12:13.864+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:12:13.864+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:12:13.869+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:12:13.869+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:12:13.869+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:12:43.876+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:12:43.878+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:12:43.879+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:12:43.879+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:12:43.884+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:12:43.884+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:12:43.885+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:13:13.892+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:13:13.894+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:13:13.905+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:13:13.913+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:13:13.914+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:13:13.918+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:13:13.918+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:13:43.922+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:13:43.922+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:13:43.924+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:13:43.924+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:13:43.934+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:13:43.934+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:13:43.935+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:14:13.941+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:14:13.941+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:14:13.942+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:14:13.942+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:14:13.947+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:14:13.947+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:14:13.947+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
-2025-11-08T21:14:43.958+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : HTTP GET http://localhost:8761/eureka/apps/delta
-2025-11-08T21:14:43.958+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : HTTP PUT http://localhost:8761/eureka/apps/PRODUCT-SERVICE/macbookpro.lan:product-service:0?status=UP&lastDirtyTimestamp=1762615873396
-2025-11-08T21:14:43.963+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:14:43.963+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Accept=[application/json, application/*+json]
-2025-11-08T21:14:43.986+05:30 DEBUG 18272 --- [product-service] [beatExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:14:43.986+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Response 200 OK
-2025-11-08T21:14:43.987+05:30 DEBUG 18272 --- [product-service] [reshExecutor-%d] o.s.web.client.RestTemplate              : Reading to [org.springframework.cloud.netflix.eureka.http.EurekaApplications]
+2025-11-08T23:04:36.368+05:30  INFO 73552 --- [product-service] [           main] c.s.p.service.ProductServiceApplication  : Starting ProductServiceApplication using Java 17.0.16 with PID 73552 (/Users/batta.sumanth/projects/microservices-new/product-service/target/classes started by batta.sumanth in /Users/batta.sumanth/projects/microservices-new/product-service)
+2025-11-08T23:04:36.369+05:30  INFO 73552 --- [product-service] [           main] c.s.p.service.ProductServiceApplication  : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T23:04:36.668+05:30  INFO 73552 --- [product-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2025-11-08T23:04:36.746+05:30  INFO 73552 --- [product-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 1 MongoDB repository interface.
+2025-11-08T23:04:36.848+05:30  INFO 73552 --- [product-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=80ee65ec-ff9f-33aa-bddd-a96cfd7449ab
+2025-11-08T23:04:36.983+05:30  INFO 73552 --- [product-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2025-11-08T23:04:36.989+05:30  INFO 73552 --- [product-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-08T23:04:36.989+05:30  INFO 73552 --- [product-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-08T23:04:37.015+05:30  INFO 73552 --- [product-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-08T23:04:37.016+05:30  INFO 73552 --- [product-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 629 ms
+2025-11-08T23:04:37.116+05:30  INFO 73552 --- [product-service] [           main] org.mongodb.driver.client                : MongoClient with metadata {"driver": {"name": "mongo-java-driver|sync|spring-boot", "version": "5.2.1"}, "os": {"type": "Darwin", "name": "Mac OS X", "architecture": "aarch64", "version": "26.0.1"}, "platform": "Java/Homebrew/17.0.16+0"} created with settings MongoClientSettings{readPreference=primary, writeConcern=WriteConcern{w=null, wTimeout=null ms, journal=null}, retryWrites=true, retryReads=true, readConcern=ReadConcern{level=null}, credential=null, transportSettings=null, commandListeners=[], codecRegistry=ProvidersCodecRegistry{codecProviders=[ValueCodecProvider{}, BsonValueCodecProvider{}, DBRefCodecProvider{}, DBObjectCodecProvider{}, DocumentCodecProvider{}, CollectionCodecProvider{}, IterableCodecProvider{}, MapCodecProvider{}, GeoJsonCodecProvider{}, GridFSFileCodecProvider{}, Jsr310CodecProvider{}, JsonObjectCodecProvider{}, BsonCodecProvider{}, EnumCodecProvider{}, com.mongodb.client.model.mql.ExpressionCodecProvider@7f2c57fe, com.mongodb.Jep395RecordCodecProvider@43935e9c, com.mongodb.KotlinCodecProvider@101cf747]}, loggerSettings=LoggerSettings{maxDocumentLength=1000}, clusterSettings={hosts=[localhost:27017], srvServiceName=mongodb, mode=SINGLE, requiredClusterType=UNKNOWN, requiredReplicaSetName='null', serverSelector='null', clusterListeners='[]', serverSelectionTimeout='30000 ms', localThreshold='15 ms'}, socketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=0, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, heartbeatSocketSettings=SocketSettings{connectTimeoutMS=10000, readTimeoutMS=10000, receiveBufferSize=0, proxySettings=ProxySettings{host=null, port=null, username=null, password=null}}, connectionPoolSettings=ConnectionPoolSettings{maxSize=100, minSize=0, maxWaitTimeMS=120000, maxConnectionLifeTimeMS=0, maxConnectionIdleTimeMS=0, maintenanceInitialDelayMS=0, maintenanceFrequencyMS=60000, connectionPoolListeners=[], maxConnecting=2}, serverSettings=ServerSettings{heartbeatFrequencyMS=10000, minHeartbeatFrequencyMS=500, serverMonitoringMode=AUTO, serverListeners='[]', serverMonitorListeners='[]'}, sslSettings=SslSettings{enabled=false, invalidHostNameAllowed=false, context=null}, applicationName='null', compressorList=[], uuidRepresentation=JAVA_LEGACY, serverApi=null, autoEncryptionSettings=null, dnsClient=null, inetAddressResolver=null, contextProvider=null, timeoutMS=null}
+2025-11-08T23:04:37.201+05:30  INFO 73552 --- [product-service] [localhost:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=localhost:27017, type=STANDALONE, cryptd=false, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=13, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=73902750, minRoundTripTimeNanos=0}
+2025-11-08T23:04:37.388+05:30 DEBUG 73552 --- [product-service] [           main] s.w.s.m.m.a.RequestMappingHandlerMapping : 5 mappings in 'requestMappingHandlerMapping'
+2025-11-08T23:04:37.418+05:30 DEBUG 73552 --- [product-service] [           main] o.s.w.s.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2025-11-08T23:04:37.431+05:30  WARN 73552 --- [product-service] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration': Unsatisfied dependency expressed through method 'setFilterChains' parameter 0: Error creating bean with name 'filterChain' defined in class path resource [com/sum/product/service/config/SecurityConfig.class]: Failed to instantiate [org.springframework.security.web.SecurityFilterChain]: Factory method 'filterChain' threw exception with message: No qualifying bean of type 'org.springframework.security.oauth2.jwt.JwtDecoder' available
+2025-11-08T23:04:37.435+05:30  INFO 73552 --- [product-service] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2025-11-08T23:04:37.443+05:30  INFO 73552 --- [product-service] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-11-08T23:04:37.452+05:30 ERROR 73552 --- [product-service] [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 0 of method setFilterChains in org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration required a bean of type 'org.springframework.security.oauth2.jwt.JwtDecoder' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.oauth2.jwt.JwtDecoder' in your configuration.
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  3.216 s
+[INFO] Finished at: 2025-11-08T23:04:37+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.4.4:run (default-cli) on project product-service: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

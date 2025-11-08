@@ -35,59 +35,42 @@
 
  :: Spring Boot ::                (v3.4.4)
 
-2025-11-08T21:00:56.759+05:30  INFO 18078 --- [           main] c.s.t.d.DiscoveryServerApplication       : Starting DiscoveryServerApplication using Java 17.0.16 with PID 18078 (/Users/batta.sumanth/projects/microservices-new/discovery-server/target/classes started by batta.sumanth in /Users/batta.sumanth/projects/microservices-new/discovery-server)
-2025-11-08T21:00:56.760+05:30  INFO 18078 --- [           main] c.s.t.d.DiscoveryServerApplication       : No active profile set, falling back to 1 default profile: "default"
-2025-11-08T21:00:57.142+05:30  INFO 18078 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f75fbd32-9aae-3806-83b6-156b9d120ec8
-2025-11-08T21:00:57.256+05:30  INFO 18078 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
-2025-11-08T21:00:57.261+05:30  INFO 18078 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2025-11-08T21:00:57.261+05:30  INFO 18078 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
-2025-11-08T21:00:57.289+05:30  INFO 18078 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
-2025-11-08T21:00:57.290+05:30  INFO 18078 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 512 ms
-2025-11-08T21:00:57.654+05:30  INFO 18078 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
-2025-11-08T21:00:57.654+05:30  INFO 18078 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
-2025-11-08T21:00:57.737+05:30  INFO 18078 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
-2025-11-08T21:00:57.737+05:30  INFO 18078 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
-2025-11-08T21:00:57.798+05:30  INFO 18078 --- [           main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
-2025-11-08T21:00:58.072+05:30  WARN 18078 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
-2025-11-08T21:00:58.080+05:30  INFO 18078 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
-2025-11-08T21:00:58.088+05:30  INFO 18078 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
-2025-11-08T21:00:58.088+05:30  INFO 18078 --- [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
-2025-11-08T21:00:58.089+05:30  INFO 18078 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1762615858088 with initial instances count: 0
-2025-11-08T21:00:58.104+05:30  INFO 18078 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
-2025-11-08T21:00:58.105+05:30  WARN 18078 --- [           main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
-2025-11-08T21:00:58.109+05:30  INFO 18078 --- [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
-2025-11-08T21:00:58.109+05:30  INFO 18078 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
-2025-11-08T21:00:58.113+05:30  INFO 18078 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
-2025-11-08T21:00:58.133+05:30  INFO 18078 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application UNKNOWN with eureka with status UP
-2025-11-08T21:00:58.138+05:30  INFO 18078 --- [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
-2025-11-08T21:00:58.138+05:30  INFO 18078 --- [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
-2025-11-08T21:00:58.138+05:30  INFO 18078 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
-2025-11-08T21:00:58.138+05:30  INFO 18078 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
-2025-11-08T21:00:58.138+05:30  INFO 18078 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
-2025-11-08T21:00:58.139+05:30  INFO 18078 --- [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
-2025-11-08T21:00:58.144+05:30  INFO 18078 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path '/'
-2025-11-08T21:00:58.145+05:30  INFO 18078 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
-2025-11-08T21:00:58.158+05:30  INFO 18078 --- [           main] c.s.t.d.DiscoveryServerApplication       : Started DiscoveryServerApplication in 1.615 seconds (process running for 1.827)
-2025-11-08T21:01:13.323+05:30  INFO 18078 --- [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2025-11-08T21:01:13.323+05:30  INFO 18078 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2025-11-08T21:01:13.327+05:30  INFO 18078 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
-2025-11-08T21:01:13.466+05:30  INFO 18078 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance PRODUCT-SERVICE/macbookpro.lan:product-service:0 with status UP (replication=false)
-2025-11-08T21:01:14.037+05:30  INFO 18078 --- [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance INVENTORY-SERVICE/macbookpro.lan:inventory-service:8082 with status UP (replication=false)
-2025-11-08T21:01:14.113+05:30  INFO 18078 --- [nio-8761-exec-6] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/macbookpro.lan:order-service:8084 with status UP (replication=false)
-2025-11-08T21:01:23.566+05:30  INFO 18078 --- [nio-8761-exec-8] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/macbookpro.lan:api-gateway:8080 with status UP (replication=false)
-2025-11-08T21:01:58.143+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
-2025-11-08T21:02:58.154+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 10ms
-2025-11-08T21:03:58.216+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 2ms
-2025-11-08T21:04:58.218+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 1ms
-2025-11-08T21:05:58.222+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 3ms
-2025-11-08T21:06:58.230+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 7ms
-2025-11-08T21:07:58.235+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 3ms
-2025-11-08T21:08:58.241+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 5ms
-2025-11-08T21:09:58.244+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 1ms
-2025-11-08T21:10:13.831+05:30  INFO 18078 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/macbookpro.lan:order-service:8084 with status UP (replication=false)
-2025-11-08T21:10:58.176+05:30  WARN 18078 --- [eerNodesUpdater] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
-2025-11-08T21:10:58.249+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 5ms
-2025-11-08T21:11:58.250+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
-2025-11-08T21:12:58.255+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 4ms
-2025-11-08T21:13:58.258+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 3ms
-2025-11-08T21:14:58.264+05:30  INFO 18078 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 4ms
+2025-11-08T23:04:20.397+05:30  INFO 73322 --- [           main] c.s.t.d.DiscoveryServerApplication       : Starting DiscoveryServerApplication using Java 17.0.16 with PID 73322 (/Users/batta.sumanth/projects/microservices-new/discovery-server/target/classes started by batta.sumanth in /Users/batta.sumanth/projects/microservices-new/discovery-server)
+2025-11-08T23:04:20.398+05:30  INFO 73322 --- [           main] c.s.t.d.DiscoveryServerApplication       : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T23:04:20.863+05:30  INFO 73322 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f75fbd32-9aae-3806-83b6-156b9d120ec8
+2025-11-08T23:04:21.006+05:30  INFO 73322 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8761 (http)
+2025-11-08T23:04:21.014+05:30  INFO 73322 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-08T23:04:21.014+05:30  INFO 73322 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-08T23:04:21.047+05:30  INFO 73322 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-08T23:04:21.047+05:30  INFO 73322 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 628 ms
+2025-11-08T23:04:21.442+05:30  INFO 73322 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON encoding codec LegacyJacksonJson
+2025-11-08T23:04:21.443+05:30  INFO 73322 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using JSON decoding codec LegacyJacksonJson
+2025-11-08T23:04:21.535+05:30  INFO 73322 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML encoding codec XStreamXml
+2025-11-08T23:04:21.535+05:30  INFO 73322 --- [           main] c.n.d.provider.DiscoveryJerseyProvider   : Using XML decoding codec XStreamXml
+2025-11-08T23:04:21.596+05:30  INFO 73322 --- [           main] o.s.v.b.OptionalValidatorFactoryBean     : Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2025-11-08T23:04:21.862+05:30  WARN 73322 --- [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-11-08T23:04:21.870+05:30  INFO 73322 --- [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-11-08T23:04:21.878+05:30  INFO 73322 --- [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-11-08T23:04:21.878+05:30  INFO 73322 --- [           main] com.netflix.discovery.DiscoveryClient    : Client configured to neither register nor query for data.
+2025-11-08T23:04:21.879+05:30  INFO 73322 --- [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1762623261878 with initial instances count: 0
+2025-11-08T23:04:21.895+05:30  INFO 73322 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initializing ...
+2025-11-08T23:04:21.895+05:30  WARN 73322 --- [           main] c.n.eureka.cluster.PeerEurekaNodes       : The replica size seems to be empty. Check the route 53 DNS Registry
+2025-11-08T23:04:21.900+05:30  INFO 73322 --- [           main] c.n.e.registry.AbstractInstanceRegistry  : Finished initializing remote region registries. All known remote regions: []
+2025-11-08T23:04:21.900+05:30  INFO 73322 --- [           main] c.n.eureka.DefaultEurekaServerContext    : Initialized
+2025-11-08T23:04:21.904+05:30  INFO 73322 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2025-11-08T23:04:21.925+05:30  INFO 73322 --- [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application UNKNOWN with eureka with status UP
+2025-11-08T23:04:21.930+05:30  INFO 73322 --- [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : isAws returned false
+2025-11-08T23:04:21.930+05:30  INFO 73322 --- [       Thread-9] o.s.c.n.e.server.EurekaServerBootstrap   : Initialized server context
+2025-11-08T23:04:21.930+05:30  INFO 73322 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Got 1 instances from neighboring DS node
+2025-11-08T23:04:21.930+05:30  INFO 73322 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Renew threshold is: 1
+2025-11-08T23:04:21.930+05:30  INFO 73322 --- [       Thread-9] c.n.e.r.PeerAwareInstanceRegistryImpl    : Changing status to UP
+2025-11-08T23:04:21.931+05:30  INFO 73322 --- [       Thread-9] e.s.EurekaServerInitializerConfiguration : Started Eureka Server
+2025-11-08T23:04:21.936+05:30  INFO 73322 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8761 (http) with context path '/'
+2025-11-08T23:04:21.937+05:30  INFO 73322 --- [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8761
+2025-11-08T23:04:21.949+05:30  INFO 73322 --- [           main] c.s.t.d.DiscoveryServerApplication       : Started DiscoveryServerApplication in 1.763 seconds (process running for 2.015)
+2025-11-08T23:04:38.553+05:30  INFO 73322 --- [nio-8761-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-08T23:04:38.553+05:30  INFO 73322 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-08T23:04:38.556+05:30  INFO 73322 --- [nio-8761-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2025-11-08T23:04:38.686+05:30  INFO 73322 --- [nio-8761-exec-2] c.n.e.registry.AbstractInstanceRegistry  : Registered instance ORDER-SERVICE/macbookpro.lan:order-service:8084 with status UP (replication=false)
+2025-11-08T23:04:47.705+05:30  INFO 73322 --- [nio-8761-exec-4] c.n.e.registry.AbstractInstanceRegistry  : Registered instance API-GATEWAY/macbookpro.lan:api-gateway:8080 with status UP (replication=false)
+2025-11-08T23:05:21.936+05:30  INFO 73322 --- [a-EvictionTimer] c.n.e.registry.AbstractInstanceRegistry  : Running the evict task with compensationTime 0ms
