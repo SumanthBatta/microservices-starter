@@ -1,0 +1,100 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.sum.techie:order-service >--------------------
+[INFO] Building order-service 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.4:run (default-cli) > test-compile @ order-service >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ order-service ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ order-service ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 10 source files with javac [debug parameters release 17] to target/classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ order-service ---
+[INFO] skip non existing resourceDirectory /Users/batta.sumanth/projects/microservices-new/order-service/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ order-service ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug parameters release 17] to target/test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.4.4:run (default-cli) < test-compile @ order-service <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.4:run (default-cli) @ order-service ---
+[INFO] Attaching agents: []
+,--.  ,--.           ,---.
+|  '--'  |,--. ,--. '   .-' ,--.,--.,--,--,--.
+|  .--.  | \  '  /  `.  `-. |  ||  ||        |
+|  |  |  |  \   '   .-'    |'  ''  '|  |  |  |
+`--'  `--'.-'  /    `-----'  `----' `--`--`--'
+          `---'
+ 
+Powered by Spring Boot 3.4.4
+2025-11-08T21:10:11.752+05:30  INFO 21549 --- [order-service] [           main] c.s.o.OrderServiceApplication            : Starting OrderServiceApplication using Java 17.0.16 with PID 21549 (/Users/batta.sumanth/projects/microservices-new/order-service/target/classes started by batta.sumanth in /Users/batta.sumanth/projects/microservices-new/order-service)
+2025-11-08T21:10:11.753+05:30  INFO 21549 --- [order-service] [           main] c.s.o.OrderServiceApplication            : No active profile set, falling back to 1 default profile: "default"
+2025-11-08T21:10:12.078+05:30  INFO 21549 --- [order-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-11-08T21:10:12.161+05:30  INFO 21549 --- [order-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 78 ms. Found 1 JPA repository interface.
+2025-11-08T21:10:12.274+05:30  INFO 21549 --- [order-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=6ec18c81-a2c5-38f9-9d25-b1e8c6117502
+2025-11-08T21:10:12.446+05:30  INFO 21549 --- [order-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8084 (http)
+2025-11-08T21:10:12.452+05:30  INFO 21549 --- [order-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-11-08T21:10:12.452+05:30  INFO 21549 --- [order-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.39]
+2025-11-08T21:10:12.487+05:30  INFO 21549 --- [order-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-11-08T21:10:12.488+05:30  INFO 21549 --- [order-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 717 ms
+2025-11-08T21:10:12.561+05:30  INFO 21549 --- [order-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-11-08T21:10:12.583+05:30  INFO 21549 --- [order-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.11.Final
+2025-11-08T21:10:12.596+05:30  INFO 21549 --- [order-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-11-08T21:10:12.704+05:30  INFO 21549 --- [order-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-11-08T21:10:12.716+05:30  INFO 21549 --- [order-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-11-08T21:10:12.801+05:30  INFO 21549 --- [order-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:testdb user=ROOT
+2025-11-08T21:10:12.802+05:30  INFO 21549 --- [order-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-11-08T21:10:12.813+05:30  WARN 21549 --- [order-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-11-08T21:10:12.823+05:30  INFO 21549 --- [order-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-11-08T21:10:13.183+05:30  INFO 21549 --- [order-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-11-08T21:10:13.201+05:30  INFO 21549 --- [order-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-11-08T21:10:13.388+05:30  WARN 21549 --- [order-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-11-08T21:10:13.503+05:30  INFO 21549 --- [order-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:testdb'
+2025-11-08T21:10:13.558+05:30  INFO 21549 --- [order-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2025-11-08T21:10:13.581+05:30  WARN 21549 --- [order-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2025-11-08T21:10:13.612+05:30  INFO 21549 --- [order-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2025-11-08T21:10:13.624+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2025-11-08T21:10:13.626+05:30  INFO 21549 --- [order-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2025-11-08T21:10:13.629+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2025-11-08T21:10:13.630+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2025-11-08T21:10:13.808+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2025-11-08T21:10:13.809+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2025-11-08T21:10:13.810+05:30  INFO 21549 --- [order-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2025-11-08T21:10:13.811+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1762616413810 with initial instances count: 4
+2025-11-08T21:10:13.813+05:30  INFO 21549 --- [order-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application ORDER-SERVICE with eureka with status UP
+2025-11-08T21:10:13.813+05:30  INFO 21549 --- [order-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1762616413813, current=UP, previous=STARTING]
+2025-11-08T21:10:13.814+05:30  INFO 21549 --- [order-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ORDER-SERVICE/macbookpro.lan:order-service:8084: registering service...
+2025-11-08T21:10:13.820+05:30  INFO 21549 --- [order-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8084 (http) with context path '/'
+2025-11-08T21:10:13.821+05:30  INFO 21549 --- [order-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8084
+2025-11-08T21:10:13.831+05:30  INFO 21549 --- [order-service] [           main] c.s.o.OrderServiceApplication            : Started OrderServiceApplication in 2.308 seconds (process running for 2.561)
+2025-11-08T21:10:13.832+05:30  INFO 21549 --- [order-service] [foReplicator-%d] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_ORDER-SERVICE/macbookpro.lan:order-service:8084 - registration status: 204
+2025-11-08T21:10:19.124+05:30  INFO 21549 --- [order-service] [nio-8084-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-11-08T21:10:19.124+05:30  INFO 21549 --- [order-service] [nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-11-08T21:10:19.125+05:30  INFO 21549 --- [order-service] [nio-8084-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-11-08T21:10:19.314+05:30 ERROR 21549 --- [order-service] [nio-8084-exec-2] i.n.r.d.DnsServerAddressStreamProviders  : Unable to load io.netty.resolver.dns.macos.MacOSDnsServerAddressStreamProvider, fallback to system defaults. This may result in incorrect DNS resolutions on MacOS. Check whether you have a dependency on 'io.netty:netty-resolver-dns-native-macos'. Use DEBUG level to see the full stack: java.lang.UnsatisfiedLinkError: failed to load the required native library
+Inventory Response: [InventoryResponse(skuCode=iphone_14, isInStock=true)]
+SKU Codes: [iphone_14]
+Inventory Response: [InventoryResponse(skuCode=iphone_14, isInStock=true)]
+SKU Codes: [iphone_14]
+Inventory Response: [InventoryResponse(skuCode=iphone_14, isInStock=true)]
+SKU Codes: [iphone_14]

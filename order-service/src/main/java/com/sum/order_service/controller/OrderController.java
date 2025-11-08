@@ -26,10 +26,15 @@ public class OrderController {
 
 
     @PostMapping
-    @ResponseStatus(HttpStatus.CREATED)
-    public String placeOrder(@RequestBody OrderRequest orderRequest) throws IllegalAccessException {
-        orderService.placeOrder(orderRequest);
-            return "order placed successfully";
+    public ResponseEntity<String> placeOrder(@RequestBody OrderRequest orderRequest) {
+        try {
+            orderService.placeOrder(orderRequest);
+            return ResponseEntity.status(HttpStatus.CREATED).body("order placed successfully");
+        } catch (IllegalAccessException e) {
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(e.getMessage());
+        } catch (IllegalArgumentException e) {
+            return ResponseEntity.status(HttpStatus.BAD_REQUEST).body(e.getMessage());
+        }
     }
 
     @GetMapping("/{orderNumber}")
